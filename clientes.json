@@ -1,0 +1,23 @@
+[
+  {
+    "id": "001",
+    "nombre": "Luis Fernández",
+    "direccion": "Avenida Arequipa 890",
+    "celular": "99999999",
+    "tipo_cliente": "Premium"
+  },
+  {
+    "id": "002",
+    "nombre": "María Quispe",
+    "direccion": "Calle Lima 450",
+    "celular": "98888888",
+    "tipo_cliente": "Normal"
+  },
+  {
+    "id": "003",
+    "nombre": "Carlos Huamán",
+    "direccion": "Jr. Cusco 123",
+    "celular": "97777777",
+    "tipo_cliente": "Premium"
+  }
+]
